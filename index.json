@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Asura Scans",
+    "id": 859191681,
+    "baseUrl": "https://asurascans.com",
+    "lang": "en",
+    "typeSource": "single",
+    "iconUrl": "https://asurascans.com/icons/apple-touch-icon.png",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": false,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/kionow/mangayomi-repo/main/asurascans.js?v=1.0.0",
+    "apiUrl": "https://api.asurascans.com",
+    "version": "1.0.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Uses the site's own JSON API (api.asurascans.com)."
+  }
+]
