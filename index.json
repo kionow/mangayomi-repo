@@ -22,6 +22,28 @@
     "notes": "Uses the site's own JSON API (api.asurascans.com)."
   },
   {
+    "name": "RawLazy",
+    "id": 465610368,
+    "baseUrl": "https://rawlazy.io",
+    "lang": "ja",
+    "typeSource": "single",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=rawlazy.io",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/kionow/mangayomi-repo/main/rawlazy.js?v=1.0.0",
+    "apiUrl": "",
+    "version": "1.0.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.5.0",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Raw Japanese manga. Pages load through the site's admin-ajax image decoder. Some titles are adult; the source is tagged NSFW."
+  },
+  {
     "name": "WeLoMa",
     "id": 831378541,
     "baseUrl": "https://weloma.net",
